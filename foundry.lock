@@ -4,5 +4,11 @@
       "name": "v1.15.0",
       "rev": "0844d7e1fc5e60d77b68e469bff60265f236c398"
     }
+  },
+  "lib/testnet-Contracts": {
+    "tag": {
+      "name": "v3.1.2",
+      "rev": "597405724dcfce9b3b62d7fffd53fe0a44347b7a"
+    }
   }
 }
